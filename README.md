@@ -7,7 +7,7 @@ I'm Mouaz a fullstack developer (IHK certified [🔗](https://www.ihk.de/osnabru
 -   Translate designs and ideas into responsive, user-friendly interfaces.
 -   Create well-documented REST APIs with Hono/Node.js for web and mobile applications.
 -   Create blogs and landing pages for small businesses & startups using WordPress or other CMS.
--   Keep up with SEO best practices to improve website visibility on search engines (Google, Bing, AWS, Cloudflare, etc.).
+-   Keep up with SEO best practices to improve website visibility on search engines (Google, Bing, etc.).
 
 ### 🔭 I’m currently working on
   - Quiz-my-PDF: App to generate and take quizzes from your PDF files (in all Languages) using Generative AI
