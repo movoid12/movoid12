@@ -17,8 +17,8 @@ I'm Mouaz a fullstack developer (IHK certified [🔗](https://www.ihk.de/osnabru
 ### Open-source contributions
 
 [![delphitools](https://github-readme-stats.vercel.app/api/pin/?username=1612elphi&repo=delphitools&theme=transparent)](https://github.com/1612elphi/delphitools)
-[![react-activity-patterns](https://github-readme-stats.vercel.app/api/pin/?username=nextjs&repo=react-activity-patterns&theme=transparent)](https://github.com/nextjs/react-activity-patterns)
 [![tldr](https://github-readme-stats.vercel.app/api/pin/?username=tldr-pages&repo=tldr&theme=transparent)](https://github.com/tldr-pages/tldr)
+[![react-activity-patterns](https://github-readme-stats.vercel.app/api/pin/?username=nextjs&repo=react-activity-patterns&theme=transparent)](https://github.com/nextjs/react-activity-patterns)
 
 ### ⚡ Tech stack:
 
