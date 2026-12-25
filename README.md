@@ -14,12 +14,6 @@ I'm Mouaz a fullstack developer (IHK certified [🔗](https://www.ihk.de/osnabru
   - Noteslify: Notes App using Next.js, React, tRPC, PostgreSQL and Drizzle ORM
   - E-Commerce Online-Shop (in planning)
 
-### Open-source contributions
-
-[![delphitools](https://github-readme-stats.vercel.app/api/pin/?username=1612elphi&repo=delphitools&theme=transparent)](https://github.com/1612elphi/delphitools)
-[![tldr](https://github-readme-stats.vercel.app/api/pin/?username=tldr-pages&repo=tldr&theme=transparent)](https://github.com/tldr-pages/tldr)
-[![react-activity-patterns](https://github-readme-stats.vercel.app/api/pin/?username=nextjs&repo=react-activity-patterns&theme=transparent)](https://github.com/nextjs/react-activity-patterns)
-
 ### ⚡ Tech stack:
 
 [![skills](https://skillicons.dev/icons?i=ts,js,nodejs,nextjs,vite,react,bootstrap,css,html,hono,aws,cloudflare,postgres,git,docker,vscode,github,gitlab&perline=10&theme=light)](https://skillicons.dev)
@@ -41,3 +35,9 @@ I'm Mouaz a fullstack developer (IHK certified [🔗](https://www.ihk.de/osnabru
 ![tRPC](https://img.shields.io/badge/tRPC-%232596BE.svg?style=flat&logo=tRPC&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=flat&logo=Prisma&logoColor=white)
 ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=flat&logo=jira&logoColor=white)
+
+### Open-source contributions
+
+[![delphitools](https://github-readme-stats.vercel.app/api/pin/?username=1612elphi&repo=delphitools&theme=transparent)](https://github.com/1612elphi/delphitools)
+[![tldr](https://github-readme-stats.vercel.app/api/pin/?username=tldr-pages&repo=tldr&theme=transparent)](https://github.com/tldr-pages/tldr)
+[![react-activity-patterns](https://github-readme-stats.vercel.app/api/pin/?username=nextjs&repo=react-activity-patterns&theme=transparent)](https://github.com/nextjs/react-activity-patterns)
