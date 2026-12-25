@@ -22,7 +22,7 @@ I'm Mouaz a fullstack developer (IHK certified [🔗](https://www.ihk.de/osnabru
 
 ### ⚡ Tech stack:
 
-[![skills](https://go-skill-icons.vercel.app/api/icons?i=ts,js,nodejs,nextjs,vite,react,bootstrap,css,html,hono,aws,cloudflare,postgres,git,docker,vscode,github,gitlab&perline=10&theme=light)](https://skillicons.dev)
+[![skills](https://skillicons.dev/icons?i=ts,js,nodejs,nextjs,vite,react,bootstrap,css,html,hono,aws,cloudflare,postgres,git,docker,vscode,github,gitlab&perline=10&theme=light)](https://skillicons.dev)
 
 ![Zod](https://img.shields.io/badge/zod-%233068b7.svg?style=flat&logo=zod&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat&logo=tailwind-css&logoColor=white)
