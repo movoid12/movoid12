@@ -1,5 +1,5 @@
 ### Mouaz Aldakkak -  Software Engineer 👋
-I'm Mouaz a fullstack developer (IHK certified [🔗](https://www.ihk.de/osnabrueck/en/productlabels/training/voctrain-1076372)) based in germany, with 5+ years of experience in software development (Node.js, Next.js, React, TypeScript). I also have hands-on experience in AWS, DevOps, ORM, LLMs, Elasticsearch, NoSQL/SQL and database design, and building APIs.
+I'm Mouaz a fullstack developer (IHK certified [🔗](https://www.ihk.de/osnabrueck/en/productlabels/training/voctrain-1076372)) based in germany, with 6+ years of experience in software development (Node.js, Next.js, React, TypeScript). I also have hands-on experience in AWS, DevOps, ORM, LLMs, Elasticsearch, NoSQL/SQL and REST APIs.
 
 ### What I do:
 
